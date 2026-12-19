@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ADA ZIONSTAR supplies electrical products and solutions. Explore our catalogue and contact us for enquiries.">
+<title>ADA ZIONSTAR | About & Services</title><style>
+:root {
+  --black: #090909;
+  --dark: #141414;
+  --gold: #d4af37;
+  --gold-light: #f3dc8a;
+  --white: #ffffff;
+  --grey: #b8b8b8;
+  --border: rgba(212, 175, 55, 0.25);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* HEADER */
+
+header {
+  background: rgba(9, 9, 9, 0.96);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 17px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.logo-star {
+  color: var(--gold);
+  font-size: 43px;
+  line-height: 1;
+  text-shadow: 0 0 18px rgba(212, 175, 55, 0.35);
+}
+
+.logo-name {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+
+.logo-name span {
+  color: var(--gold);
+}
+
+.logo-caption {
+  color: var(--grey);
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 2px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 13px;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-cta {
+  padding: 11px 16px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+
+/* HERO SECTION */
+
+.hero {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 40px 14px 35px;
+  gap: 12px;
+  min-height: auto;
+}
+
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero-description {
+  color: var(--grey);
+  max-width: 520px;
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+
+.primary-button {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--black);
+  padding: 15px 24px;
+  font-weight: bold;
+  border: 1px solid var(--gold);
+  transition: 0.25s;
+}
+
+.primary-button:hover {
+  background: var(--gold-light);
+  transform: translateY(-2px);
+}
+
+.secondary-button {
+  display: inline-block;
+  border: 1px solid var(--border);
+  padding: 15px 24px;
+  margin-left: 10px;
+  transition: 0.25s;
+}
+
+.secondary-button:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.hero-visual {
+  min-height: 250px;
+  height: 250px;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: 12px;
+  background:
+    radial-gradient(circle at center,
+      rgba(212, 175, 55, 0.22),
+      transparent 70%),
+    linear-gradient(145deg, #1d1b15, #090909);
+  overflow: hidden;
+}
+
+.hero-visual::before,
+.hero-visual::after {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  transform: rotate(45deg);
+}
+
+.hero-visual::after {
+  width: 170px;
+  height: 170px;
+}
+
+.hero-emblem {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-emblem .star {
+  display: block;
+  color: var(--gold);
+  font-size: 130px;
+  line-height: 1.2;
+  text-shadow: 0 0 45px rgba(212, 175, 55, 0.25);
+}
+
+.hero-emblem p {
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+.hero-emblem small {
+  color: var(--gold-light);
+  letter-spacing: 5px;
+  font-size: 10px;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+  padding: 75px 24px;
+}
+
+.section-inner {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-heading {
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin-bottom: 9px;
+}
+
+.section-heading h2 span {
+  color: var(--gold);
+}
+
+.section-heading p {
+  color: var(--grey);
+  max-width: 620px;
+}
+
+.categories-section {
+  background: #111111;
+  border-top: 1px solid #252525;
+  border-bottom: 1px solid #252525;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.category-card {
+  display: block;
+  background: #181818;
+  border: 1px solid #303030;
+  padding: 25px 18px;
+  min-height: 175px;
+  text-align: left;
+  color: var(--white);
+  transition: 0.25s;
+}
+
+.category-card:hover,
+.category-card.active {
+  border-color: var(--gold);
+  background: #211d12;
+  transform: translateY(-3px);
+}
+
+.category-icon {
+  display: block;
+  font-size: 34px;
+  margin-bottom: 17px;
+}
+
+.category-card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.category-card p {
+  color: var(--grey);
+  font-size: 12px;
+}
+
+/* CATALOGUE */
+
+.catalogue-section {
+  background: var(--black);
+}
+
+.catalogue-controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.catalogue-controls input,
+.catalogue-controls select {
+  width: 100%;
+  padding: 14px;
+  color: var(--white);
+  background: #181818;
+  border: 1px solid #383838;
+  outline: none;
+  border-radius: 2px;
+}
+
+.catalogue-controls input:focus,
+.catalogue-controls select:focus {
+  border-color: var(--gold);
+}
+
+.catalogue-controls select option {
+  background: #181818;
+}
+
+.catalogue-status {
+  color: var(--grey);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.product-card {
+  background: #151515;
+  border: 1px solid #292929;
+  transition: 0.25s;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.product-art {
+  min-height: 190px;
+  background:
+    radial-gradient(circle, #28251b, #151515 70%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.product-symbol {
+  font-size: 65px;
+  filter: drop-shadow(0 5px 12px rgba(0, 0, 0, 0.4));
+}
+
+.sample-label {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  color: var(--gold-light);
+  background: #090909;
+  border: 1px solid var(--border);
+  padding: 4px 8px;
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product-category {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.product-info h3 {
+  margin: 8px 0;
+  font-size: 19px;
+}
+
+.product-meta {
+  color: var(--grey);
+  font-size: 13px;
+  margin-bottom: 17px;
+}
+
+.enquiry-button {
+  display: block;
+  text-align: center;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  background: transparent;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.enquiry-button:hover {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  padding: 45px 20px;
+  text-align: center;
+  border: 1px dashed #383838;
+  color: var(--grey);
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+  background: #111111;
+  border-top: 1px solid #252525;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-panel {
+  padding: 35px;
+  border: 1px solid var(--border);
+  background: linear-gradient(145deg, #201d14, #101010);
+}
+
+.about-panel .star {
+  color: var(--gold);
+  font-size: 75px;
+}
+
+.about-panel h3 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.about-panel p,
+.about-copy p {
+  color: var(--grey);
+  margin-bottom: 16px;
+}
+
+.about-copy h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about-copy h2 span {
+  color: var(--gold);
+}
+
+/* CONTACT SECTION */
+
+.contact-section {
+  text-align: center;
+}
+
+.contact-section .section-heading p {
+  margin: auto;
+}
+
+.contact-box {
+  border: 1px solid var(--border);
+  background: #141414;
+  padding: 38px 20px;
+  margin-top: 28px;
+}
+
+.contact-box h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.contact-box p {
+  color: var(--grey);
+  margin-bottom: 23px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #050505;
+  border-top: 1px solid var(--border);
+  padding: 35px 24px;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-brand {
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.footer-brand span {
+  color: var(--gold);
+}
+
+.footer-inner p {
+  color: var(--grey);
+  font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+  .nav-links {
+    gap: 12px;
+    font-size: 12px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr 0.8fr;
+    gap: 20px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .catalogue-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .catalogue-controls input {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 14px 16px;
+  }
+
+  .logo-star {
+    font-size: 35px;
+  }
+
+  .logo-name {
+    font-size: 17px;
+  }
+
+  .logo-caption {
+    font-size: 8px;
+    
+    letter-spacing: 2px;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.nav-links a:not(.nav-cta) {
+  display: inline-block;
+  font-size: 11px;
+  }
+
+  .nav-cta {
+    padding: 9px 10px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 65px 20px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero-visual {
+    min-height: 245px;
+  }
+
+  .hero-emblem .star {
+    font-size: 95px;
+  }
+
+  .section {
+    padding: 55px 18px;
+  }
+
+  .category-grid {
+    gap: 10px;
+  }
+
+  .category-card {
+    padding: 18px 13px;
+    min-height: 155px;
+  }
+
+  .category-card h3 {
+    font-size: 14px;
+  }
+
+  .catalogue-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .catalogue-controls input {
+    grid-column: auto;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-art {
+    min-height: 220px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-panel {
+    padding: 25px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .secondary-button {
+    margin: 12px 0 0;
+  }
+}
+.product-art {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+/* ADA ZIONSTAR product catalogue improvements */
+
+.product-card {
+  height: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.product-art {
+  min-height: 200px;
+  background: #ffffff;
+}
+
+.product-image {
+  height: 200px;
+  object-fit: contain;
+}
+
+.product-info {
+  padding: 16px;
+}
+
+.product-category {
+  color: #d4af37;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.product-info h3 {
+  margin: 8px 0;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.product-meta {
+  color: #b8b8b8;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ADA ZIONSTAR HOMEPAGE HERO IMAGE */
+.hero-image {
+  display: block;
+  width: 100%;
+  height: 250px;
+  min-height: 250px;
+  object-fit: contain;
+  border-radius: inherit;
+}
+
+.hero-visual:has(.hero-image)::before,
+.hero-visual:has(.hero-image)::after {
+  display: none;
+}
+  
+/* MOBILE NAVIGATION IMPROVEMENT */
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 27px;
+  width: 46px;
+  height: 42px;
+  border-radius: 5px;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+
+  .navbar {
+    position: relative;
+    flex-wrap: wrap;
+    padding: 12px 16px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 16px 16px;
+    background: #141414;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.12);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 12px 8px;
+    font-size: 15px !important;
+    border-bottom: 1px solid rgba(0,0,0,0.10);
+  }
+
+  .nav-links .nav-cta {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 10px;
+    padding: 10px 16px;
+  }
+}
+
+/* ADA ZIONSTAR — MOBILE PRODUCT CATALOGUE */
+
+@media (max-width: 600px) {
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .product-card {
+    min-width: 0;
+    border-radius: 9px;
+  }
+
+  .product-art {
+    min-height: 130px;
+    height: 130px;
+  }
+
+  .product-image {
+    width: 100%;
+    height: 130px;
+    padding: 8px;
+    object-fit: contain;
+  }
+
+  .product-info {
+    padding: 11px;
+  }
+
+  .product-info h3 {
+    font-size: 14px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .product-category {
+    font-size: 10px;
+  }
+
+  .product-meta {
+    font-size: 11px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    margin-bottom: 12px;
+  }
+
+  .enquiry-button {
+    font-size: 10px;
+    padding: 10px 5px;
+    line-height: 1.3;
+  }
+
+}
+
+/* ADA ZIONSTAR — MOBILE HOMEPAGE IMPROVEMENT */
+
+@media (max-width: 600px) {
+.hero {
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  padding: 38px 18px 30px;
+  gap: 14px;
+  min-height: auto;
+}
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+  }
+
+  .hero h1 {
+    font-size: clamp(34px, 9vw, 42px);
+    line-height: 1.12;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+  }
+
+  .hero .primary-button,
+  .hero .secondary-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 10px 0 0;
+    padding: 13px 12px;
+    font-size: 12px;
+  }
+
+  .hero-visual {
+    min-height: 210px;
+    height: 210px;
+    border-radius: 10px;
+  }
+
+  .hero-image {
+    min-height: 210px;
+    height: 210px;
+    object-fit: contain;
+  }
+
+}
+@media (max-width: 600px) {
+  section {
+    padding: 45px 16px;
+  }
+
+  section h2 {
+    font-size: 25px;
+    line-height: 1.3;
+  }
+
+  section p {
+    line-height: 1.7;
+  }
+}
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 40px 16px;
+  }
+
+  .contact-section .contact-box {
+    width: 100%;
+    padding: 22px 16px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+  }
+
+  .contact-section .contact-box h3 {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .contact-section .contact-box p {
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-section .contact-box a.primary-button,
+  .contact-section .contact-box a.secondary-button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    margin: 10px 0;
+    padding: 13px 10px;
+  }
+}
+ @media (max-width: 600px) {
+  footer {
+    padding: 35px 16px 25px;
+    text-align: center;
+  }
+
+  .footer-inner {
+    width: 100%;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .footer-brand {
+    font-size: 23px;
+    margin-bottom: 15px;
+  }
+
+  footer p {
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    margin: 12px 0;
+  }
+
+  footer a {
+    display: inline-block;
+    padding: 4px;
+  }
+} 
+
+/* Shared page layout fixes */
+body { background: #090909; background-attachment: fixed; }
+.hero { display: grid; max-width: 1200px; margin: 0 auto; grid-template-columns: 1.15fr 0.85fr; }
+.hero-visual { position: relative; }
+.category-card { cursor: pointer; }
+.nav-links a { color: var(--white); }
+@media (max-width: 600px) {
+  .nav-links { background: #141414 !important; }
+  .nav-links a { color: #fff !important; }
+  .hero { grid-template-columns: 1.15fr 0.85fr; }
+}
+.page-intro { max-width: 1200px; margin: 0 auto; padding: 55px 24px 15px; }
+.page-intro h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.15; }
+.page-intro h1 span { color: var(--gold); }
+@media (max-width: 600px) { .page-intro { padding: 38px 18px 8px; } }
+</style></head><body><header>
+<nav class="navbar">
+<a class="logo" href="index.html" aria-label="ADA ZIONSTAR homepage"><span class="logo-star">★</span><span><span class="logo-name">ADA <span>ZIONSTAR</span></span><span class="logo-caption">POWERING POSSIBILITIES</span></span></a>
+<button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="index.html">Home</a><a href="index.html#categories">Categories</a><a href="products.html">Products</a><a href="about.html#about">About</a><a href="about.html#services">Our Services</a><a href="about.html#branches">Our Location</a><a href="about.html#contact" class="nav-cta">Contact Us</a>
+</div></nav></header><main><div class="page-intro"><p class="eyebrow">Who We Are</p><h1>About <span>ADA ZIONSTAR</span></h1><p>Learn about our business, electrical services and central location.</p></div><section class="section about-section" id="about">
+<div class="section-inner about-grid">
+<div class="about-panel">
+<span class="star">★</span>
+<h3>ADA ZIONSTAR</h3>
+<p>
+  Your trusted destination for electrical products,
+  installation and related electrical solutions.
+</p>
+</div>
+<div class="about-copy">
+<p class="eyebrow">About Our Business</p>
+<h2>Quality You Can <span>Count On.</span></h2>
+<p>
+  ADA ZIONSTAR supplies electrical products and provides electrical
+  services to meet the needs of residential and commercial customers.
+  We help customers explore product options and discuss their
+  electrical requirements with our team.
+</p>
+<p>
+  Our product range includes lighting, cables, wiring accessories,
+  solar products and electrical appliances. We also provide electrical
+  installation and related services. Contact your preferred branch
+  to enquire about products, availability, prices and service requests.
+</p>
+<a class="primary-button" href="products.html">
+        BROWSE CATALOGUE
+      </a>
+</div>
+</div>
+</section><section class="section branches-section" id="branches">
+<div class="section-inner">
+<h2>Visit Our <span>Central Location</span></h2>
+<p>
+        Visit ADA ZIONSTAR for quality electrical products,
+        product enquiries and professional electrical services.
+      </p>
+</div>
+<div class="category-grid">
+<div class="category-card">
+<span class="star">★</span>
+<h3>ADA ZIONSTAR</h3>
+<p>
+          KM 13, Lagos–Abeokuta Expressway, opposite Akebaje
+          Shopping Complex, Obada, Ogun State, 110104, Nigeria.
+        </p>
+<p>
+<strong>Phone:</strong>
+<a href="tel:+2347067778430">0706 777 8430</a>
+</p>
+<a class="primary-button" href="https://www.google.com/maps/search/?api=1&amp;query=KM+13+Lagos-Abeokuta+Expressway+opposite+Akebaje+Shopping+Complex+Obada+Ogun+State+110104+Nigeria" rel="noopener noreferrer">
+          GET DIRECTIONS
+        </a>
+</div>
+</div>
+
+</section><section class="section services-section" id="services">
+<div class="section-inner">
+<div class="section-heading">
+<p class="eyebrow">What We Do</p>
+<h2>Electrical Solutions <span>You Can Count On.</span></h2>
+<p>
+        Beyond supplying quality electrical products, ADA ZIONSTAR
+        provides electrical services for homes, commercial buildings
+        and larger projects. Contact our team to discuss your needs.
+      </p>
+</div>
+<div class="category-grid">
+<div class="category-card">
+<span class="star">★</span>
+<h3>Electrical Installation</h3>
+<p>
+          Installation of lighting, electrical fittings and related
+          equipment.
+        </p>
+</div>
+<div class="category-card">
+<span class="star">★</span>
+<h3>Wiring &amp; Fittings</h3>
+<p>
+          Electrical wiring, sockets, switches and other electrical
+          fittings for suitable projects.
+        </p>
+</div>
+<div class="category-card">
+<span class="star">★</span>
+<h3>Repairs &amp; Maintenance</h3>
+<p>
+          Electrical fault checks, repairs and maintenance services.
+        </p>
+</div>
+<div class="category-card">
+<span class="star">★</span>
+<h3>Electrical Projects</h3>
+<p>
+          Contact us to discuss electrical requirements for
+          residential and commercial projects.
+        </p>
+</div>
+</div>
+
+    &lt;
+<div class="contact-box">
+<h3>Need Professional Electrical Services?</h3>
+<p>
+    From electrical installations to wiring and larger projects,
+    contact ADA ZIONSTAR to discuss your requirements and find
+    out how our team can help.
+  </p>
+<a class="primary-button" href="#contact">
+    DISCUSS YOUR PROJECT
+  </a>
+</div>
+</div></section><section class="section contact-section" id="contact">
+<div class="contact-box">
+<h3>How Can We Help You?</h3>
+<p>
+    Looking for electrical products or professional electrical
+    services? Contact ADA ZIONSTAR to discuss your needs,
+    confirm product availability and prices, or request more information.
+  </p>
+<a class="primary-button" href="products.html">
+    EXPLORE PRODUCTS
+  </a>
+<a class="secondary-button" href="#services">
+    OUR ELECTRICAL SERVICES
+  </a>
+<a class="secondary-button" href="tel:+2347067778430">
+    CALL ADA ZIONSTAR
+  </a>
+</div>
+<div class="contact-box">
+<h3>Let's Help You Find It.</h3>
+<p>
+        Choose a product in our catalogue and use its enquiry button
+        to ask us about it.
+      </p>
+<p>
+<strong>Email:</strong>
+<a href="mailto:zionstar37@gmail.com">zionstar37@gmail.com</a>
+</p>
+<p>
+<strong>Phone:</strong>
+<a href="tel:+2347067778430">0706 777 8430</a>
+</p>
+<a class="primary-button" href="products.html">
+        FIND A PRODUCT
+      </a>
+</div>
+
+</section></main><footer><div class="footer-inner"><div class="footer-brand">★ ADA <span>ZIONSTAR</span></div><p>ZION STAR ELECTRICAL COMPANY</p><p>KM 13, Lagos–Abeokuta Expressway, Obada, 110104, Ogun State, Nigeria.</p><p>Phone / WhatsApp: <a href="tel:+2347067778430">0706 777 8430</a></p><p>Email: <a href="mailto:zionstar37@gmail.com">zionstar37@gmail.com</a></p><p>&copy; <span id="currentYear"></span> ADA ZIONSTAR. All rights reserved.</p></div></footer><script>
+document.getElementById("currentYear").textContent = new Date().getFullYear();
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+if (menuToggle && navLinks) {
+ menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+  menuToggle.setAttribute("aria-expanded", isOpen);
+ });
+ navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+  navLinks.classList.remove("open"); menuToggle.textContent = "☰"; menuToggle.setAttribute("aria-expanded", "false");
+ }));
+}
+</script></body></html>
